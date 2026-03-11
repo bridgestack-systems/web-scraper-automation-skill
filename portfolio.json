@@ -1,0 +1,17 @@
+{
+  "skill": "Automation",
+  "name": "web-scraper-automation-skill",
+  "title": "Multi-Site Product & Content Scraper",
+  "description": "A configurable web scraping automation tool that extracts product information, pricing, and content from multiple websites simultaneously. Features CSV export, duplicate detection, and error handling for reliable data collection.",
+  "tech_stack": [
+    "Python",
+    "BeautifulSoup4",
+    "Requests",
+    "Pandas",
+    "CSV",
+    "JSON",
+    "Threading"
+  ],
+  "built_at": "2026-03-11T14:59:52.425529",
+  "built_by": "portfolio-agent"
+}
